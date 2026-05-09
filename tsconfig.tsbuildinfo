@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/layout/tabbar.tsx","./src/components/ui/card.tsx","./src/pages/calculatorpage.tsx","./src/pages/journalpage.tsx","./src/pages/settingspage.tsx","./src/pages/statspage.tsx","./src/types/settings.ts","./src/types/symbol.ts","./src/types/trade.ts"],"errors":true,"version":"5.9.3"}
